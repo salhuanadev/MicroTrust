@@ -1,0 +1,491 @@
+.home-container {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg-primary);
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin: 0 0 20px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--primary-cyan), var(--primary-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+  animation: holographic-shift 3s ease-in-out infinite;
+}
+
+.hero-content .subtitle {
+  font-size: 1.5rem;
+  margin: 0 0 15px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.hero-content .tagline {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin: 0 0 40px;
+  font-weight: 500;
+}
+
+/* Sección de login */
+.login-section {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.login-card {
+  background: var(--bg-card);
+  border-radius: var(--border-radius-xl);
+  padding: 40px;
+  max-width: 500px;
+  width: 100%;
+  backdrop-filter: blur(20px);
+  border: var(--border-subtle);
+  box-shadow: var(--shadow-medium);
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-normal);
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--glow-medium), var(--shadow-strong);
+}
+
+.login-card h2 {
+  color: var(--text-primary);
+  margin: 0 0 20px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.login-description {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin: 0 0 30px;
+  line-height: 1.6;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.1rem;
+  margin: 20px 0;
+  background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+  color: white;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: var(--transition-normal);
+  box-shadow: var(--glow-subtle);
+  font-weight: 600;
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--glow-medium), var(--shadow-medium);
+}
+
+.btn-login i {
+  margin-right: 10px;
+}
+
+.login-info {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 20px 0 0;
+  padding: 15px;
+  border-radius: var(--border-radius-md);
+  background: rgba(0, 212, 255, 0.05);
+  border: var(--border-subtle);
+}
+
+.login-info i {
+  margin-right: 8px;
+  color: var(--primary-cyan);
+}
+
+/* Sección de carga */
+.loading-section {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.loading-card {
+  background: var(--bg-card);
+  border-radius: var(--border-radius-lg);
+  padding: 40px;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  border: var(--border-subtle);
+  box-shadow: var(--shadow-medium);
+  min-width: 300px;
+}
+
+.loading-card p {
+  color: var(--text-secondary);
+  margin: 20px 0 0;
+  font-size: 1.1rem;
+}
+
+/* Sección post-login */
+.post-login-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.welcome-card {
+  background: var(--bg-card);
+  border-radius: var(--border-radius-xl);
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  backdrop-filter: blur(20px);
+  border: var(--border-subtle);
+  box-shadow: var(--shadow-medium);
+  text-align: center;
+  transition: var(--transition-normal);
+}
+
+.welcome-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--glow-medium), var(--shadow-strong);
+}
+
+.welcome-card h2 {
+  color: var(--text-primary);
+  margin: 0 0 20px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.user-role {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin: 15px 0;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.welcome-text {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin: 20px 0;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.client-actions {
+  display: flex;
+  gap: 20px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-loan, .btn-my-loans {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: var(--transition-normal);
+  font-weight: 600;
+  border: none;
+  min-width: 200px;
+}
+
+.btn-loan {
+  background: linear-gradient(135deg, var(--primary-green), #059669);
+  color: white;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+}
+
+.btn-loan:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+}
+
+.btn-my-loans {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: var(--border-medium);
+}
+
+.btn-my-loans:hover {
+  background: var(--bg-card);
+  border-color: var(--primary-cyan);
+  box-shadow: var(--glow-subtle);
+}
+
+.btn-disconnect {
+  background: transparent;
+  border: var(--border-accent);
+  color: var(--primary-cyan);
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: var(--transition-normal);
+  font-weight: 600;
+}
+
+.btn-disconnect:hover {
+  background: var(--primary-cyan);
+  color: var(--bg-primary);
+  box-shadow: var(--glow-medium);
+}
+
+/* Información de la empresa */
+.company-info {
+  margin: 60px 0;
+  text-align: center;
+}
+
+.company-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.feature-card {
+  background: var(--bg-card);
+  border-radius: var(--border-radius-lg);
+  padding: 30px;
+  transition: var(--transition-normal);
+  backdrop-filter: blur(20px);
+  border: var(--border-subtle);
+  box-shadow: var(--shadow-subtle);
+  text-align: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--glow-subtle), var(--shadow-medium);
+}
+
+.feature-card h3 {
+  color: var(--text-primary);
+  margin: 0 0 15px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Cómo funciona */
+.how-it-works {
+  margin: 60px 0;
+  text-align: center;
+}
+
+.how-it-works h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.step {
+  background: var(--bg-card);
+  border-radius: var(--border-radius-lg);
+  padding: 30px;
+  transition: var(--transition-normal);
+  backdrop-filter: blur(20px);
+  border: var(--border-subtle);
+  box-shadow: var(--shadow-subtle);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.step:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--glow-subtle), var(--shadow-medium);
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: white;
+  box-shadow: var(--glow-subtle);
+}
+
+.step h3 {
+  color: var(--text-primary);
+  margin: 0 0 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.step p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Efectos especiales */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { 
+    box-shadow: var(--glow-subtle);
+  }
+  50% { 
+    box-shadow: var(--glow-medium);
+  }
+}
+
+.pulse-effect {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .hero-content .subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .login-card {
+    padding: 30px;
+  }
+  
+  .welcome-card {
+    padding: 30px;
+  }
+  
+  .client-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn-loan, .btn-my-loans {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 40px 15px;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-content .subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .hero-content .tagline {
+    font-size: 1rem;
+  }
+  
+  .login-card {
+    padding: 25px;
+    margin: 20px;
+  }
+  
+  .welcome-card {
+    padding: 25px;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  
+  .company-info h2,
+  .how-it-works h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-container {
+    padding: 15px;
+  }
+  
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-content .subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .login-card {
+    padding: 20px;
+  }
+  
+  .welcome-card {
+    padding: 20px;
+  }
+  
+  .client-actions {
+    gap: 15px;
+  }
+  
+  .btn-login,
+  .btn-disconnect {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
